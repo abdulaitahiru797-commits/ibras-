@@ -1,240 +1,59 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
+<DOCtype html>
+<html>
+    <head><meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nibras Technology</title>
+    <title>Josephine Sarfo.com</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        body { font-family: sans-serif; margin: 0; padding: 20px; background: #f4f4f4; text-align: center; }
         
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #5050b4;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            padding: 1rem 0;
-            text-align: center;
-        }
-        
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-        
-        nav {
-            background: #333;
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            padding: 1rem;
-        }
-        
-        nav a {
-            color: rgb(241, 238, 238);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-        
-        nav a:hover {
-            color: #667eea;
-        }
-        
-        .hero {
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400"><rect fill="%23f0f0f0" width="1200" height="400"/><circle cx="100" cy="100" r="80" fill="%23667eea" opacity="0.2"/><circle cx="1100" cy="300" r="100" fill="%23764ba2" opacity="0.2"/></svg>');
-            padding: 4rem 2rem;
-            text-align: center;
-        }
-        
-        .hero h2 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-            color: #667eea;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-        
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin: 2rem 0;
-        }
-        
-        .card {
-            border: 1px solid #ddd;
-            border-radius: 8px;
+        /* 1. Designed Circle for Profile Picture */
+        .profile-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border-radius: 50%; /* Makes it a circle */
+            border: 5px solid #3498db; /* Designed border */
             overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
-        
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+        .profile-container img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* 2. Responsive Grid for Works and Videos */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
         }
-        
-        .card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-        
-        .card-content {
-            padding: 1.5rem;
-        }
-        
-        .card h3 {
-            color: #667eea;
-            margin-bottom: 0.5rem;
-        }
-        
-        .card a {
-            display: inline-block;
-            margin-top: 1rem;
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        
-        .card a:hover {
-            text-decoration: underline;
-        }
-        
-        footer {
-            background: #22175e;
-            color: rgb(239, 238, 241);
-            text-align: center;
-            padding: 2rem;
-            margin-top: 3rem;
-        }
+        .gallery-item { background: white; padding: 10px; border-radius: 8px; }
+        .gallery-item img, .gallery-item video { width: 100%; border-radius: 4px; }
     </style>
 </head>
 <body>
-    <header>
-        <h1> <img src="nib.jpg"/> Nibras Technology</h1>
-        <h2>CEO: Tahiru Abdallah Bancy</h2>
-        <p>Innovating the Future, Today</p>
-    </header>
-    
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#About">About</a>
-    </nav>
-    
-    <section class="hero" id="home">
-        <h2><img src=""/>Welcome to Nibras Technology</h2>
-        <p>Cutting-edge solutions for modern challenges</p>
-    </section>
 
-<div class="container">
-        <section id="Home">
-            <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem;">Home</h2>
-            <div class="grid">
-                <div class="card">
-                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect fill='%23e0e7ff'/><text x='50%' y='50%' fill='%23667eea' font-size='20' text-anchor='middle' dominant-baseline='middle'>Our Mission</text></svg>" alt="Our Mission">
-                    <div class="card-content">
-                        <p>to solve real-life and business problems by transforming ideas into functional, high-quality software, acting as both architect and problem solver.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect fill='%23e0e7ff'/><text x='50%' y='50%' fill='%23667eea' font-size='20' text-anchor='middle' dominant-baseline='middle'>Our Vision</text></svg>" alt="Our Vision">
-                    <div class="card-content">                        <p>Ranging from professional software development and collaborative open-source projects to competitive programming, hobbyist coding, and educational pursuits.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect fill='%23e0e7ff'/><text x='50%' y='50%' fill='%23667eea' font-size='20' text-anchor='middle' dominant-baseline='middle'>Our Philosophy</text></svg>" alt="Our Philosophy">
-                    <div class="card-content">
-                        <p>balancing technical logic with practical, user-focused solutions, emphasizing simplicity, maintainability, and continuous learning.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    <div class="container">
-        <section id="services">
-            <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem;">Our Services</h2>
-            <div class="grid">
-                <div class="card">
-                    <img src="web.png" alt="Web Development">
-                    <div class="card-content">
-                        <h3>Web Development</h3>
-                        <p>Modern, responsive websites built with the latest technologies.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img src="prog.png" alt="App Design">
-                    <div class="card-content">
-                        <h3>Computer Programming</h3>
-                        <p>to instruct computers to automate tasks, solve complex problems, and increase efficiency.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img src="ctr.png">
-                    <div class="card-content">
-                        <h3>Computer Training</h3>
-                        <p>Comprehensive training programs to enhance your programming skills.</p>
-                        <a href="#services">Learn More →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section id="portfolio">
-            <h2 style="text-align: center; color: #667eea; margin: 3rem 0 2rem;">Featured Projects</h2>
-            <div class="grid">
-                <div class="card">
-                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect fill='%23e0e7ff'/><text x='50%' y='50%' fill='%23667eea' font-size='20' text-anchor='middle' dominant-baseline='middle'>Project Alpha</text></svg>" alt="Project Alpha">
-                    <div class="card-content">
-                        <h3>Project Alpha</h3>
-                        <p>E-commerce platform for global retail operations.</p>
-                        <a href="#">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect fill='%23f3e8ff'/><text x='50%' y='50%' fill='%23764ba2' font-size='20' text-anchor='middle' dominant-baseline='middle'>Project Beta</text></svg>" alt="Project Beta">
-                    <div class="card-content">
-                        <h3>Project Beta</h3>
-                        <p>AI-powered analytics dashboard for data insights.</p>
-                        <a href="#">View Project →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <!-- Profile Section -->
+    <div class="profile-container">
+        <img src="profile-picture.jpg" alt="Profile Picture">
     </div>
-    
-    <footer id="About">
-        <h3>Nibras Technology</h3>
-        <p>Email: info@nibrastech.com | Phone: +233 (0) 245-463-755</p>
-        <p>Location: Pokuase Amanfrom/ Greater Accra/ Ghana.</p>
-        <p>&copy; 2024 Nibras Technology. All rights reserved.</p>
-    </footer>
+    <h1>Josephine Sarfo</h1>
+    <p>Creative & Professional Designer</p>
+
+    <!-- Work Gallery: Pictures -->
+    <h2>My Works</h2>
+    <div class="gallery">
+        <div class="gallery-item"><img src="jjj1.jpg" alt="Work 1"><h2>Favorite designed dress</h2></div>
+        <div class="gallery-item"><img src="jjj2.jpg" alt="Work 2"><h2>2nd Best designed dress</h2></div>
+    </div>
+
+    <!-- Video Section: Working Process -->
+    <h2>Watch Me Work</h2>
+    <div class="gallery">
+        <div class="gallery-item">
+            <video controls>
+                <source src="First - Trim.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
 </body>
-</html>
